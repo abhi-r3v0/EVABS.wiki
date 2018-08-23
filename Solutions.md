@@ -1,0 +1,14 @@
+Now that we have the application installed, we are ready! Launch the application and enter your name when prompted. After this, you'll be taken to the `Challenges` activity with a list of challenges.
+
+### LEVEL 1: Debug Me
+
+As the name as already suggested, this is something to do with debugging. `SYS_CTRL` greets us with a message and it has a button to log some secret key. On clicking the button, a message is displayed which clearly indicates that the developer has logged some important data. The hint points to `finding the log of running apps using ADB`.
+By simply Googling this line alone, we'll come across something called `logcat`. 
+ADB logcat is a utility that helps us in seeing what happens in the background of an Android device. This is useful when we need to understand what's passively happening in the background, which is otherwise, not visible in the application. 
+Consider a situation wherein you need to see the response code from the server, but it can't be shown on the application. This is where logging the data becomes helpful. In an Android activity, data can be logged using 
+`Log.d("this is the debug tag", "this is the message")`
+If this is not removed, sensitive information could be logged from an application. 
+
+So, now let us try ADB logcat:
+
+`adb logcat`
