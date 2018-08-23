@@ -1,5 +1,4 @@
-# Welcome to the EVABS wiki!
----
+## Welcome to the EVABS wiki!
 
 ## Find all the help you need here!
 
