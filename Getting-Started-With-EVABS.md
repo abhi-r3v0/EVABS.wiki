@@ -31,4 +31,8 @@ If the device is connected with USB debugging on, this should show the serial nu
 * If it's a device, make sure to put the USB connection on `USB storage` mode. If it's on `Charge-only`, which is default on many devices, ADB will not work.
 * From here onwards, I will be using `device` to refer to both an Android device/emulator.
 
-If the above command showed your device, you're good to go! Download the [EVABS APK](https://github.com/abhi-r3v0/EVABS/blob/master/EVABSv1.0.1.apk) file. Oen a terminal window in the downloaded folder and install the apk to the device.
+If the above command showed your device, you're good to go! Download the [EVABS APK](https://github.com/abhi-r3v0/EVABS/blob/master/EVABSv1.0.1.apk) file or clone the whole repo if you're planning to have a look at the project. Open a terminal window in the downloaded folder and install the apk to the device:
+
+`adb install EVABSv1.0.1.apk`
+
+This will give `success` message indicating the installation. This completes the initial setup for the labs.
