@@ -28,5 +28,7 @@ If the device is connected with USB debugging on, this should show the serial nu
 
 **Note**: 
 * [Go here](https://www.howtogeek.com/129728/how-to-access-the-developer-options-menu-and-enable-usb-debugging-on-android-4.2/) to know how to enable USB debugging.
-* If it's a device, make sure to put the USB conncetion on `USB storage` mode. If it's on `Charge-only`, which is default on many devices, ADB will not work.
+* If it's a device, make sure to put the USB connection on `USB storage` mode. If it's on `Charge-only`, which is default on many devices, ADB will not work.
+* From here onwards, I will be using `device` to refer to both an Android device/emulator.
 
+If the above command showed your device, you're good to go! Download the [EVABS APK](https://github.com/abhi-r3v0/EVABS/blob/master/EVABSv1.0.1.apk) file. Oen a terminal window in the downloaded folder and install the apk to the device.
