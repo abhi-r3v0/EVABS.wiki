@@ -35,4 +35,4 @@ If the above command showed your device, you're good to go! Download the [EVABS 
 
 `adb install EVABSv1.0.1.apk`
 
-This will give `success` message indicating the installation. This completes the initial setup for the labs.
+This will give `success` message indicating the installation. This completes the initial setup for the labs. Head on to the 'Solutions' page to start solving the labs. 
