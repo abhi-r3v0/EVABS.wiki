@@ -18,5 +18,15 @@ First of all, since this is an Android application, we obviously need an Android
 ADB (Android Debug Bridge) is a command-line tool that comes packed with the Android SDK. Just like the name suggests, it's a bridge between your computer and your Android device. This utility is used for multiple purposes including installation of apps into the device, retrieving or copying a file to/from the device etc.
 As far as Android security and development is concerned, ADB is a must in the arsenal. In case you're womdering an easy way to install ADB in Linux, here it is:
 
-                          `` sudo apt-get install android-tools-adb``
+`sudo apt-get install android-tools-adb`
+
+To check the successful installation of ADB, connect your device/start your emulator and open a terminal window and do:
+
+`adb devices`
+
+If the device is connected with USB debugging on, this should show the serial number of the device/name of the emulator along with the port. 
+
+**Note**: 
+* [Go here](https://www.howtogeek.com/129728/how-to-access-the-developer-options-menu-and-enable-usb-debugging-on-android-4.2/) to know how to enable USB debugging.
+* If it's a device, make sure to put the USB conncetion on `USB storage` mode. If it's on `Charge-only`, which is default on many devices, ADB will not work.
 
