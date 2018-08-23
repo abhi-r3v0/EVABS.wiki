@@ -5,4 +5,7 @@ EVABS (Extremely Vulnerable Android Labs) is an Android application that aims at
 ### Requisites:
 * Linux/MAC (Recommended)
 * Basic Android programming 
+* Android device (rooted)/Emulator
+
+Setting up of rest of the requirements pertaining to each level will be covered in the solutions section while solving the levels. 
 
