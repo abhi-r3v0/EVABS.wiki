@@ -39,9 +39,3 @@ Here, we have our first flag! Level 1 complete.
 
 ### FLAG: EVABS{logging_info_never_safel}
 
----
-
-# Level 2:
-### Challenge: File Access
-### Points   : 20
-
