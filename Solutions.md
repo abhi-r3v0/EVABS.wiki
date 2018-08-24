@@ -26,3 +26,15 @@ So, now let us try ADB logcat:
 `adb logcat`
 
 ![](https://github.com/abhi-r3v0/EVABS/blob/master/docs/images/logcat.png)
+
+This shows us all the background processes within the device and is continuous. Since it is difficult to identify a single line from here, let's call `grep` to help us.
+
+`adb logcat | grep EVABS`
+
+Now if we click on the `log the key` button, we see:
+
+![](https://github.com/abhi-r3v0/EVABS/blob/master/docs/images/level1flag.png)
+
+Here, we have our first flag! Level 1 complete.
+
+### FLAG: EVABS{logging_info_never_safel}
