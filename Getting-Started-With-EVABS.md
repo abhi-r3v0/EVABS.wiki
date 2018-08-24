@@ -24,6 +24,8 @@ To check the successful installation of ADB, connect your device/start your emul
 
 `adb devices`
 
+![adb devices](https://github.com/abhi-r3v0/EVABS/blob/master/docs/images/adbdevices.png)
+
 If the device is connected with USB debugging on, this should show the serial number of the device/name of the emulator along with the port. 
 
 **Note**: 
@@ -34,5 +36,7 @@ If the device is connected with USB debugging on, this should show the serial nu
 If the above command showed your device, you're good to go! Download the [EVABS APK](https://github.com/abhi-r3v0/EVABS/blob/master/EVABSv1.0.1.apk) file or clone the whole repo if you're planning to have a look at the project. Open a terminal window in the downloaded folder and install the apk to the device:
 
 `adb install EVABSv1.0.1.apk`
+
+![](https://github.com/abhi-r3v0/EVABS/blob/master/docs/images/installSuccess.png)
 
 This will give a `success` message indicating the installation. This completes the initial setup for the labs. Head on to the 'Solutions' page to start solving the labs. 
