@@ -1,8 +1,11 @@
 Now that we have the application installed, we are ready! Launch the application and enter your name when prompted. After this, you'll be taken to the `Challenges` activity with a list of challenges.
+There are multiple ways to solve any given level, depending on the expertise and experience of the user. So, feel free to experiment. Here, I will be writing my intended solution.  
 
-### Level 1:
-Challenge name: Debug Me
-Points        : 10
+---
+
+# Level 1:
+### Challenge: Debug Me
+### Points   : 10
 
 As the name has already suggested, this is something to do with debugging. `SYS_CTRL` greets us with a message and it has a button to log some secret key. 
 
