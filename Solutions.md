@@ -16,10 +16,16 @@ On clicking the button, a message is displayed which clearly indicates that the 
 ![](https://github.com/abhi-r3v0/EVABS/blob/master/docs/images/level1-2.png)
 
 By simply Googling this line alone, we'll come across something called `logcat`. 
+
+#### What is 'logcat'?
 ADB logcat is a utility that helps us in seeing what happens in the background of an Android device. This is useful when we need to understand what's passively happening in the background, which is otherwise, not visible in the application. 
 Consider a situation wherein you need to see the response code from the server, but it can't be shown on the application. This is where logging the data becomes helpful. In an Android activity, data can be logged using 
 `Log.d("this is the debug tag", "this is the message")`
-If this is not removed, sensitive information could be logged from an application. 
+If this is not removed, sensitive information could be logged from an application. Many a time, developers leave debug information in the application even after the debugging has been completed and the application is going into release.
+
+### Work Around:
+
+Always check for debug tags in the source code. If the codebase is large, run the application and use `adb logcat` to check if the application is leaking any sensitive data.
 
 So, now let us try ADB logcat:
 
