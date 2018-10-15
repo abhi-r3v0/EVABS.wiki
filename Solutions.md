@@ -9,6 +9,10 @@ There are multiple ways to solve any given level, depending on the expertise and
 
 As the name has already suggested, this is something to do with debugging. `SYS_CTRL` greets us with a message and it has a button to log some secret key. 
 
+** Debugging ** as the name suggests is the process of identifying bugs and eliminating them (de-eliminate, bug-errors). This is an important aspect of any kind of software development irrespective of the platform, operating system or the programming language. Most of the modern day IDEs and software development platforms provide tools for debugging. Android SDK has one too and is called ADB (Android Debug Bridge). Please refer to the previous section to know the installation/initialization process of ADB, if you haven't installed yet.
+
+Now, back to the challenge,
+
 ![](https://github.com/abhi-r3v0/EVABS/blob/master/docs/images/level1-1.png)
 
 On clicking the button, a message is displayed which clearly indicates that the developer has logged some important data. The hint points to `finding the log of running apps using ADB`.
