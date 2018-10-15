@@ -24,9 +24,12 @@ As far as Android security and development are concerned, ADB is a must in the a
 Before we go ahead and check ADB, we need to connect our device to the computer or start our emulator.
 To start an emulator from the Android SDK, navigate to the ```SDK folder (depends on where you have extracted it) > tools``` and open a terminal session here. 
 ` ./emulator -list-avds` will list all the created and available emulators. If this command results null, please go ahead and check the process to [create an AVD](https://stuff.mit.edu/afs/sipb/project/android/docs/tools/devices/managing-avds-cmdline.html).
+
 ![](https://github.com/abhi-r3v0/EVABS/blob/master/docs/images/listavds.png)
 
 Then, launch an AVD of your choice with `./emulator @your_avd_name`
+
+![](https://github.com/abhi-r3v0/EVABS/blob/master/docs/images/launcavd.png)
 
 To check the successful installation of ADB, connect your device/start your emulator and open a terminal window and do:
 
