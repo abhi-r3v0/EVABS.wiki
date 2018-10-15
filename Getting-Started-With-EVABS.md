@@ -1,10 +1,11 @@
 ### Welcome to the EVABS wiki!
 
-EVABS (Extremely Vulnerable Android Labs) is an Android application that aims at helping Android security beginners with a CTF-style, story-based lab series. The application has 12 levels as of now, with the difficulty stepping-up linearly. Each level introduces the user to a particular vulnerability and gifts a flag if exploited successfully.  
+EVABS (Extremely Vulnerable Android Labs) is an Android application that aims at helping Android security beginners with a CTF-style, story-based lab series. The application has 12 levels as of now, with the difficulty stepping-up linearly. Each level introduces the user to a particular vulnerability and gifts a flag if exploited successfully. At every level, the player is exposed to a different vulnerability which can be found in real-world applications. 
 
 ### Requisites:
 * Linux/MAC (Recommended)
-* Basic Android programming 
+* Basic Java/Android programming 
+* Android SDK + Studio
 * Android device (rooted)/Emulator
 
 Setting up of rest of the requirements pertaining to each level will be covered in the ``Solutions`` section while solving the levels. 
@@ -19,6 +20,10 @@ ADB (Android Debug Bridge) is a command-line tool that comes packed with the And
 As far as Android security and development are concerned, ADB is a must in the arsenal. In case you're wondering an easy way to install ADB in Linux, here it is:
 
 `sudo apt-get install android-tools-adb`
+
+Before we go ahead and check ADB, we need to connect our device to the computer or start our emulator.
+To start an emulator from the Android SDK, navigate to the ```SDK folder (depends on where you have extracted it) > tools``` and open a terminal session here. 
+` ./emulator -list-devices` will list all the created and available emulators. If this command results null, please go ahead and check the process to [create an AVD](https://stuff.mit.edu/afs/sipb/project/android/docs/tools/devices/managing-avds-cmdline.html) 
 
 To check the successful installation of ADB, connect your device/start your emulator and open a terminal window and do:
 
