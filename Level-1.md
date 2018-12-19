@@ -50,10 +50,3 @@ Here, we have our first flag! Level 1 complete.
 ### FLAG: EVABS{logging_info_never_safel}
 
 ---
-
-# Level 2:
-### Challenge: File Access
-### Points: 20
-
-EVABS claims the file has been stored safely which means, it's not. The hint suggests looking into the 'assets' and points to the apk file.
-
